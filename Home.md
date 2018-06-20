@@ -1,8 +1,8 @@
 Welcome to the chris wiki!
 
-Getting started:
+Getting started the development setup:
 
-===  CUBE
+### CUBE
 ```
 > cd ~/src
 > git clone git@github.com:FNNDSC/ChRIS_ultron_backEnd.git
@@ -10,8 +10,8 @@ Getting started:
 > docker-make-chris_dev.sh
 ```
 
-=== CHRIS
-Requirements: bower and polymer-cli
+### CHRIS
+Requirements: [bower](https://bower.io/) and [polymer-cli](https://www.polymer-project.org/2.0/docs/tools/polymer-cli)
 ```
 > cd ~/src
 > git clone git@github.com:FNNDSC/chris.git
@@ -19,3 +19,5 @@ Requirements: bower and polymer-cli
 > bower install
 > polymer serve
 ```
+
+### CHRIS DOCK
